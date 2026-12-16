@@ -1,30 +1,40 @@
 # Shayen Thomas
 
-**Software Developer building AI, accessibility and bioinformatics systems.**
+Software developer from Kerala, India, working at the intersection of
+artificial intelligence, accessibility and bioinformatics.
 
-I develop practical software across adaptive education, biomedical
-informatics, open source and institutional digital infrastructure.
+I'm a Computer Science and Engineering undergraduate at Sahrdaya College
+of Engineering and Technology, pursuing a minor in Bioinformatics.
+I build software for education, scientific research and the web.
 
-## What I’m working on
+## Selected projects
 
-- **NeuroLearn AI** — adaptive Malayalam learning for neurodivergent students
-- **Sydney** — biomedical variant intelligence using ClinVar and PubMed
-- **Accessibility Menu** — open-source accessibility toolkit for React and Next.js
-- **Sahrdaya Website & CMS** — institutional migration from WordPress to Next.js
+- **NeuroLearn AI** — Adaptive Malayalam learning platform for neurodivergent students.
+- **Sydney** — Biomedical variant interpretation using ClinVar and PubMed.
+- **BioFlow** — Visual workflow builder for DNA and protein sequence analysis.
+- **Accessibility Menu** — Open-source accessibility toolkit for React and Next.js.
+- **SharkDown** — Visual Markdown editor with native GitHub integration.
 
-## Community and leadership
+## Open source
+
+I contribute to [Galaxy](https://github.com/galaxyproject/galaxy),
+an open-source platform for computational biology and scientific workflows.
+
+[View merged contributions ↗](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ashayen71421+-user%3Ashayen71421&type=pullrequests)
+
+## Community
 
 - Chief Technology Officer — IEDC Sahrdaya
 - Webmaster — IEEE Education Society Kerala Chapter
 - Technical Coordinator — IEEE Kerala ATIIG
 - Technical Team Member — STRIDE, K-DISC
 
-## Focus areas
+## Technologies
 
-`Artificial Intelligence` · `Web Accessibility` · `Bioinformatics`  
-`Next.js` · `FastAPI` · `Python` · `TypeScript` · `Open Source`
+`Python` `TypeScript` `Next.js` `React` `FastAPI` `Docker` `Linux`
 
-## Connect
+## Elsewhere
 
-- Portfolio: [shayenthomas.in](https://www.shayenthomas.in/)
-- LinkedIn: [Shayen Thomas](https://www.linkedin.com/in/shayen-thomas/)
+[Portfolio](https://www.shayenthomas.in/) ·
+[Blog](https://www.shayenthomas.in/blog) ·
+[LinkedIn](https://www.linkedin.com/in/shayen-thomas/)
